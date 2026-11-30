@@ -54,7 +54,7 @@ The NULL (pad) is a 4key macropad that has a rotary encoder, an oled display and
 
 |--> 1x 0.91 inch oled display
 
-|--> 4x M3x5x4 Heatset inserts
+|--> 4x M2x2mm Heatset inserts
 
 |--> 1x Case (1x 3d printed part)
 
