@@ -1,0 +1,21 @@
+{
+    "layers": [
+        {
+            "name": "WASD",
+            "keys": ["KC.W", "KC.A", "KC.S", "KC.D", "KC.MUTE"],
+            "encoder": ["KC.VOLD", "KC.VOLU"]
+        },
+        {
+            "name": "MEDIA",
+            "keys": ["KC.MPLY", "KC.MPRV", "KC.MNXT", "KC.TO(0)", "KC.MUTE"],
+            "encoder": ["KC.VOLD", "KC.VOLU"]
+        }
+    ],
+    "oled": {
+        "title": "NULL MACROPAD",
+        "inverted_header": true,
+        "show_counter": true,
+        "show_logo": true,
+        "logo_path": "/logo.bmp"
+    }
+}
