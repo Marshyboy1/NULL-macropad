@@ -13,6 +13,8 @@ At the time of build I realised I have forgotten to put tolerances in the case t
 ![PCB Design](https://i.imgur.com/MZWd1Xc.png)
 ![PCB Design with silkscreen](https://i.imgur.com/HRaQOKm.png)
 
+## Production folder
+In the productionv1 folder you are going to find the base files to make this project. The case file, pcb gerber file and the .uf2 file.
 ## Firmware
 This macropad uses KMK lib,CircuitPython lib and python written firmware.
 I will leave the necessery files in the "Firmware setup" folder.
