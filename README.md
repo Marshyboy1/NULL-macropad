@@ -3,6 +3,13 @@
 ![The-whole-project](https://i.imgur.com/EAyIyLz.png)
 
 This project was quite fun to build.
+## Description
+The NULL (pad) is a 4key macropad that has a rotary encoder, an oled display and can be fully customized based on your preferences.
+
+* Keyboard Maintainer: [Matias](https://github.com/Marshyboy1)
+* Hardware Supported: *This macropad uses and supports the seeed studio xiao RP2040, MX-Style switches, EC11 Rotary encoders and a  0.91 inch OLED display*
+* Hardware Availability: *Just search up the names of the supported hardware. You'll find them directly and what costs fit your budget best based on shipping costs*
+  
 ## Disclaimer
 At the time of build I realised I have forgotten to put tolerances in the case therefore the PCB might have a really tight fit or won't fit at all. You can use the case file and fix the tolerances for now, or wait till i am able to fix it.
 ## Schematic
@@ -38,12 +45,6 @@ I will leave the necessery files in the "Firmware setup" folder.
    * Replace `code.py` in the root of the **`CIRCUITPY`** drive with the `code.py` from this repository's `firmware` folder.
    * The macropad will reload automatically within one second and is ready to use.
 
-## Description
-The NULL (pad) is a 4key macropad that has a rotary encoder, an oled display and can be fully customized based on your preferences.
-
-* Keyboard Maintainer: [Matias](https://github.com/Marshyboy1)
-* Hardware Supported: *This macropad uses and supports the seeed studio xiao RP2040, MX-Style switches, EC11 Rotary encoders and a  0.91 inch OLED display*
-* Hardware Availability: *Just search up the names of the supported hardware. You'll find them directly and what costs fit your budget best based on shipping costs*
 
 ## BOM 
 |--> 1x seeed studio rp2040
