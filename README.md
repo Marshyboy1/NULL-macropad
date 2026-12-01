@@ -35,7 +35,7 @@ A compact, customizable 4-key macropad built around the Seeed Studio XIAO RP2040
 | 4× | M2×2mm heatset inserts | Subject to change based on final screw test |
 | 4× | Screws *(TBD — placeholder)* | Exact thread size and length currently being tested |
 
-*(Parts can be sourced from AliExpress, Amazon, or your preferred local electronics supplier.)*
+*(Parts can be sourced from AliExpress, Amazon, or your local electronics supplier.)*
 
 ---
 
@@ -43,7 +43,7 @@ A compact, customizable 4-key macropad built around the Seeed Studio XIAO RP2040
 
 - **`productionv1/`** — PCB Gerber files, 3D case files, and the CircuitPython `.uf2` bootloader image.
 - **`firmware/`** — `code.py`, `config.json`, and the required CircuitPython libraries.
-- **`docs/`** — Web-based keymap and OLED configurator (hosted via GitHub Pages).
+- **`docs/`** — Web-based keymap and OLED configurator.
 
 ---
 
