@@ -28,13 +28,14 @@ A compact, customizable 4-key macropad built around the Seeed Studio XIAO RP2040
 | Qty | Component | Notes |
 | :--- | :--- | :--- |
 | 1× | Seeed Studio XIAO RP2040 | Microcontroller |
-| 4× | MX-style mechanical switches | + 4× keycaps |
+| 4× | MX-style hall effect or mechanical switches | + 4× keycaps |
 | 1× | EC11 rotary encoder | With push-button click |
 | 1× | 0.91" OLED display (128×32) | I2C SSD1306 (`0x3C`) |
 | 1× | 3D-printed case | Found in `productionv1/` |
 | 4× | M2×2mm heatset inserts | Subject to change based on final screw test |
 | 4× | Screws *(TBD — placeholder)* | Exact thread size and length currently being tested |
 
+*(I also recommand getting hall effect switches for better customization and performance)*          
 *(Parts can be sourced from AliExpress, Amazon, or your local electronics supplier.)*
 
 ---
