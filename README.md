@@ -1,6 +1,6 @@
 # NULL-macropad
 
-![The-whole-project](https://i.imgur.com/EAyIyLz.png)
+![The-whole-project](https://i.imgur.com/ioiKVlk.png)
 
 A compact, customizable 4-key macropad built around the Seeed Studio XIAO RP2040, featuring a clickable rotary encoder, a 0.91" OLED display, and a browser-based configurator. This project was a lot of fun to build—and because every switch is wired directly to ground, no diodes are required.
 
